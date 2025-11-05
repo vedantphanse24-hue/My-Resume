@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soham Parab | Computer Engineer</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+    body {
+      background: #f6f8fb;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      color: #fff;
+      text-align: center;
+      padding: 2.5rem 1rem;
+      position: relative;
+    }
+    header h1 {
+      font-size: 2.5rem;
+    }
+    header h3 {
+      font-weight: 400;
+      margin-top: 0.4rem;
+    }
+    header p#greet {
+      margin-top: 0.5rem;
+      font-style: italic;
+    }
+    section {
+      padding: 2rem 1rem;
+      max-width: 800px;
+      margin: auto;
+    }
+    h2 {
+      color: #0077b6;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #0077b6;
+      display: inline-block;
+      padding-bottom: 0.2rem;
+    }
+    ul {
+      margin-left: 1.5rem;
+      list-style-type: square;
+    }
+    .project {
+      margin-bottom: 1rem;
+    }
+    a {
+      color: #0077b6;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      background: #023e8a;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    /* Scroll to top button */
+    #topBtn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #0077b6;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      display: none;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+      transition: background 0.3s;
+    }
+    #topBtn:hover {
+      background: #00b4d8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Soham Parab</h1>
+    <h3>Computer Engineering Student</h3>
+    <p>Shah & Anchor Kutchhi Engineering College</p>
+    <p id="greet"></p>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a Computer Engineering student who loves exploring software development, AI, and modern web technologies.
+      I enjoy building projects that blend creativity with functionality and continuously learning new tools and frameworks.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>C / C++ / Java</li>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Python & Machine Learning Basics</li>
+      <li>Database Management (MySQL)</li>
+      <li>Git & Version Control</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Smart Attendance System</h3>
+      <p>A face-recognition-based tool for automating attendance in classrooms.</p>
+    </div>
+    <div class="project">
+      <h3>Portfolio Website</h3>
+      <p>A responsive personal portfolio to showcase my work using HTML, CSS, and JavaScript.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p><strong>B.E. in Computer Engineering</strong><br>
+       Shah & Anchor Kutchhi Engineering College<br>
+       (Expected Graduation: 2026)
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:sohamparab@gmail.com">sohamparab@gmail.com</a></p>
+    <p>LinkedIn: <a href="#" target="_blank">linkedin.com/in/sohamparab</a></p>
+    <p>GitHub: <a href="#" target="_blank">github.com/sohamparab</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Soham Parab. All rights reserved.</p>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button id="topBtn" title="Go to top">↑</button>
+
+  <script>
+    // Dynamic greeting message
+    const hour = new Date().getHours();
+    const greet = document.getElementById("greet");
+    if (hour < 12) greet.textContent = "Good Morning!";
+    else if (hour < 18) greet.textContent = "Good Afternoon!";
+    else greet.textContent = "Good Evening!";
+
+    // Scroll-to-top button logic
+    const topBtn = document.getElementById("topBtn");
+    window.onscroll = function() {
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        topBtn.style.display = "block";
+      } else {
+        topBtn.style.display = "none";
+      }
+    };
+    topBtn.onclick = function() {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+  </script>
+</body>
+</html>
